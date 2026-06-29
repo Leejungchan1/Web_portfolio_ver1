@@ -1,0 +1,177 @@
+@charset "UTF-8";
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background-color: #F8F9FA;
+
+    display: flex;
+}
+
+.main__slide {
+    display: flex !important;
+    width: 100%;
+    height: 100vh;
+}
+
+.main section{
+    flex: 1;
+    padding: 100px;
+}
+
+.main section h2{
+    display: none;
+}
+
+.main__info dl{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.main__details{
+    flex: 1;
+}
+
+.main__details dt{
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #f5b6d0;
+}
+
+.main__details dd{
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 20px;
+}
+
+.main__details dd.details__name{
+    font-size: 30px;
+    font-weight: 800;
+    color: #f5b6d0;
+    margin-bottom: 10px;
+}
+
+
+
+.main__visual{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.main__visual article{
+    flex: 1;
+}
+
+.main__character{
+}
+
+.main__character h3{
+    font-size: 40px;
+    color: #f5b6d0;
+}
+
+.character{
+    width: 100%;
+    height: 250px;
+    margin: 40px 0 40px 0;
+
+    display: flex;
+    justify-content: center;
+}
+
+.character img{
+    object-fit: cover;
+}
+
+.main__character p{
+    font-size: 20px;
+}
+
+.main__character{
+
+}
+
+.main__color h3{
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #f5b6d0;
+;
+}
+
+.color__details{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.color{
+    max-width: 280px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.color img{
+    margin-right: 20px;
+}
+
+.color figcaption{
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.main__mockup{
+    width: 100%;
+}
+
+.main__mockup img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.main__mockup figcaption{
+    display: none;
+}
+
+
+
+.slick-arrow{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    border: none;
+    cursor: pointer;
+    width: 40px;
+    height: 28px;
+    text-indent: -9999px;
+    opacity: 0.5;
+    transition: all 0.3s ease-in-out;
+    z-index: 10000;
+}
+
+
+.slick-arrow.slick-prev{
+    background: url(../img/화살표\ 왼\ off.png);
+    margin-left: -47%;
+    background-size: contain;
+}
+
+.slick-arrow.slick-next{
+    margin-left: 47%;
+    background: url(../img/화살표\ 오른\ off.png);
+    background-size: contain;
+}
+
+.slick-arrow:hover.slick-prev{
+    opacity: 1;
+}
+
+.slick-arrow:hover.slick-next{
+    opacity: 1;
+}

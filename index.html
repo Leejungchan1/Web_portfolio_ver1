@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web portfolio</title>
+
+    <link rel="stylesheet" href="css/web-portfolio.css">
+    <link rel="stylesheet" href="css/reset.css">
+
+    <script src="JavaScript/jquery-3.7.1.js"></script>
+    <script src="JavaScript/web-portfolio.js"></script>
+    <script src="JavaScript/slick.js"></script>
+
+</head>
+<body>
+    <div id="wrap">
+        <header class="header">
+            <nav class="header__navi menu">
+                <ul class="menu__list">
+                    <li class="menu__item">
+                        <a href="#intro" class="menu__link">PORTFOLIO</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#profile" class="menu__link">PROFILE</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#homepage" class="menu__link">HOMEPAGE</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#uiux" class="menu__link">UI / UX</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#redesign" class="menu__link">REDESIGN</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#package" class="menu__link">PACKAGE DESIGN</a>
+                    </li>
+                </ul> <!-- menu__list -->
+            </nav> <!-- header__navi -->
+        </header> <!-- header -->
+
+        <main class="main">
+            <section class="main__intro main__page" id="intro">
+                <div class="main__title">
+                    <h2>PORTFOLIO</h2>
+                    <p>LEE JENG CHAN</p>
+                </div>  <!-- main__title -->
+            </section> <!-- main__intro -->
+
+            <section class="main__profile main__page" id="profile">
+                <h2>소개</h2>
+                <div class="profile__inner">
+                    <aside class="profile__visual">
+                        <p>내일은 누군가에게는 당연한 일상이지만, 누군가에게는 간절한 소망일 수 있다.</p>
+    
+                        <figure class="profile__picture">
+                            <img src="img/포폴 사진.jpg" alt="사진">
+                        </figure>
+    
+                        <p>어제보다 더 나은 오늘을 위해 끊임없이 배우고 성장하는 웹 퍼블리셔, 이정찬입니다.</p>
+                    </aside> <!-- profile__visual -->
+
+                    <article class="profile__content">
+                        <section class="profile__info profile__page">
+                            <h3>Profile</h3>
+                            <dl>
+                                <div class="profile__item">
+                                    <dt>Name</dt>
+                                    <dd>이정찬</dd>
+                                </div>
+
+                                <div class="profile__item">
+                                    <dt>Birth</dt>
+                                    <dd>1996.03.01</dd>
+                                </div>
+
+                                <div class="profile__item">
+                                    <dt>Mail</dt>
+                                    <dd>wjdcks0159@gmail.com</dd>
+                                </div>
+
+                                <div class="profile__item">
+                                    <dt>Phone</dt>
+                                    <dd>010.2608.4162</dd>
+                                </div>
+
+                                <div class="profile__item">
+                                    <dt>Github</dt>
+                                    <dd><a href="https://github.com/Leejungchan1" target="_blank" tabindex="0" title="새창으로 열기">github.com/Leejungchan1</a></dd>
+                                </div>
+                            </dl>
+                        </section> <!-- profile__info -->
+
+                        <section class="profile__skill profile__page">
+                            <h3>Skill</h3>
+                            <ul class="skill__list">
+                                <li><img src="img/HTML_icon.png" alt="HTML_icon"></li>
+                                <li><img src="img/CSS_icon.png" alt="CSS_icon"></li>
+                                <li><img src="img/jQuery_icon.png" alt="jQuery_icon"></li>
+                                <li><img src="img/JavaScript_icon.png" alt="JavaScript_icon"></li>
+                                <li><img src="img/Photoshop_icon.png" alt="Photoshop_icon"></li>
+                                <li><img src="img/Illustrator_icon.png" alt="Illustrator_icon"></li>
+                                <li><img src="img/Figma_icon.png" alt="Figma_icon"></li>
+                            </ul>
+                        </section> <!-- profile__skill -->
+
+                        <section class="profile__education profile__page">
+                            <h3>Education</h3>
+                            <ul>
+                                <li><span>2024.10</span> 구리 하이미디어 웹퍼블리셔 과정 수료</li>
+                                <li><span>2021.02</span> 중원대학교 신재생에너지자원학과 졸업</li>
+                                <li><span>2015.02</span> 구리 고등학교 졸업</li>
+                            </ul>
+                        </section> <!-- profile__education -->
+
+                        <section class="profile__Certificate profile__page">
+                            <h3>Certificate</h3>
+                            <ul>
+                                <li>웹디자인기능사</li>
+                                <li>GTQ 1급</li>
+                                <li>ITQ A등급(한글,파워포인트,엑셀)</li>
+                                <li>운전면허 2종 보통</li>
+                            </ul>
+                        </section> <!-- profile__Certificate -->
+                    </article> <!-- profile__content -->
+                </div> <!-- profile__inner -->
+            </section> <!-- main__profile -->
+
+            <section class="main__work main__page" id="homepage">
+                <h2>작업물</h2>
+                <article class="work__info work__info-ver-01">
+                    <div class="work__header work__header-ver-01">
+                        <span>HOMEPAGE</span>
+                        <p>PROJECT 01</p>
+                        <p>개인 프로젝트</p>
+                        <p>홈페이지 (반응형)</p>
+                        <h3>HYUNDAI E&C</h3>
+                    </div> <!-- work__header -->
+                    <dl>
+                        <div class="work__details">
+                            <dt>작업기간</dt>
+                            <dd>7일</dd>
+                        </div>
+
+                        <div class="work__details">
+                            <dt>기여도</dt>
+                            <dd>100%</dd>
+                        </div>
+                    </dl>
+
+                    <ul class="work__skill">
+                        <li>
+                            <img src="img/HTML_icon.png" alt="HTML_icon">
+                        </li>
+                        <li>
+                            <img src="img/CSS_icon.png" alt="CSS_icon">
+                        </li>
+                        <li>
+                            <img src="img/jQuery_icon.png" alt="jQuery_icon">
+                        </li>
+                        <li>
+                            <img src="img/JavaScript_icon.png" alt="JavaScript_icon">
+                        </li>
+                    </ul> <!-- work__skill -->
+
+                    <div class="link link-ver-01">
+                        <a href="http://hyundai-pofol.netlify.app" class="btn__view" target="_blank" title="새창으로 사이트 보기">VIEW SITE</a>
+                    </div> <!-- link -->
+
+                    <div class="work__explain">
+                        <p>OVERVIEW</p>
+                        <p>
+                        HYUNDAI E&C의 홈페이지를 참고하여 디자인과 기능을 구현하고, 반응형 웹을 적용하였습니다.
+                        </p>
+                    </div> <!-- work__explain -->
+
+                </article> <!-- work_info -->
+                <figure class="work__image work__image-ver-01 slide">
+                    <img src="img/HYUNDAI E&C ver1.png" alt="HYUNDAI E&C 목업사진">
+                </figure> <!-- work__image -->
+            </section> <!-- main__work -->
+
+            <section class="main__work main__page">
+                <h2>작업물</h2>
+                <article class="work__info work__info-ver-02">
+                    <div class="work__header work__header-ver-02">
+                        <span>HOMEPAGE</span>
+                        <p>PROJECT 02</p>
+                        <p>개인 프로젝트</p>
+                        <p>홈페이지 (반응형)</p>
+                        <h3>Starbucks Korea</h3>
+                    </div> <!-- work__header -->
+                    <dl>
+                        <div class="work__details">
+                            <dt>작업기간</dt>
+                            <dd>7일</dd>
+                        </div>
+
+                        <div class="work__details">
+                            <dt>기여도</dt>
+                            <dd>100%</dd>
+                        </div>
+                    </dl>
+
+                    <ul class="work__skill">
+                        <li>
+                            <img src="img/HTML_icon.png" alt="HTML_icon">
+                        </li>
+                        <li>
+                            <img src="img/CSS_icon.png" alt="CSS_icon">
+                        </li>
+                        <li>
+                            <img src="img/jQuery_icon.png" alt="jQuery_icon">
+                        </li>
+                        <li>
+                            <img src="img/JavaScript_icon.png" alt="JavaScript_icon">
+                        </li>
+                    </ul> <!-- work__skill -->
+
+                    <div class="link link-ver-02">
+                        <a href="http://starbicks-pofol.netlify.app" class="btn__view" target="_blank" title="새창으로 사이트 보기">VIEW SITE</a>
+                    </div> <!-- link -->
+
+                    <div class="work__explain">
+                        <p>OVERVIEW</p>
+                        <p>
+                        Starbucks Korea의 홈페이지를 참고하여 디자인과 기능을 구현하고, 반응형 웹을 적용하였습니다.
+                        </p>
+                    </div> <!-- work__explain -->
+                </article> <!-- work_info -->
+
+                <figure class="work__image work__image-ver-02">
+                    <img src="img/Starbucks Korea ver1.png" alt="Starbucks Korea 목업사진">
+                </figure> <!-- work__image -->
+            </section> <!-- main__work -->
+
+            <section class="main__work main__page">
+                <h2>작업물</h2>
+                <article class="work__info work__info-ver-03">
+                    <div class="work__header work__header-ver-03">
+                        <span>HOMEPAGE</span>
+                        <p>PROJECT 03</p>
+                        <p>개인 프로젝트</p>
+                        <p>홈페이지 (반응형)</p>
+                        <h3>Nexon</h3>
+                    </div> <!-- work__header -->
+                    <dl>
+                        <div class="work__details">
+                            <dt>작업기간</dt>
+                            <dd>7일</dd>
+                        </div>
+
+                        <div class="work__details">
+                            <dt>기여도</dt>
+                            <dd>100%</dd>
+                        </div>
+                    </dl>
+
+                    <ul class="work__skill">
+                        <li>
+                            <img src="img/HTML_icon.png" alt="HTML_icon">
+                        </li>
+                        <li>
+                            <img src="img/CSS_icon.png" alt="CSS_icon">
+                        </li>
+                        <li>
+                            <img src="img/jQuery_icon.png" alt="jQuery_icon">
+                        </li>
+                        <li>
+                            <img src="img/JavaScript_icon.png" alt="JavaScript_icon">
+                        </li>
+                    </ul> <!-- work__skill -->
+
+                    <div class="link link-ver-03">
+                        <a href="http://nexon-pofol.netlify.app" class="btn__view" target="_blank" title="새창으로 사이트 보기">VIEW SITE</a>
+                    </div> <!-- link -->
+
+                    <div class="work__explain">
+                        <p>OVERVIEW</p>
+                        <p>
+                        NEXON의 게임 홈페이지를 참고하여 디자인과 기능을 구현하고, 반응형 웹을 적용하였습니다.
+                        </p>
+                    </div> <!-- work__explain -->
+
+                </article> <!-- work_info -->
+
+                <figure class="work__image work__image-ver-03">
+                    <img src="img/Nexon ver1.png" alt="Nexon 목업사진">
+                </figure> <!-- work__image -->
+            </section> <!-- main__work -->
+
+            <section class="main__work main__page">
+                <h2>작업물</h2>
+                <article class="work__info work__info-ver-04">
+                    <div class="work__header work__header-ver-04">
+                        <span>HOMEPAGE</span>
+                        <p>PROJECT 04</p>
+                        <p>개인 프로젝트</p>
+                        <p>홈페이지 (반응형)</p>
+                        <h3>낙원: LAST PARADISE</h3>
+                    </div> <!-- work__header -->
+                    <dl>
+                        <div class="work__details">
+                            <dt>작업기간</dt>
+                            <dd>5일</dd>
+                        </div>
+
+                        <div class="work__details">
+                            <dt>기여도</dt>
+                            <dd>100%</dd>
+                        </div>
+                    </dl>
+
+                    <ul class="work__skill">
+                        <li>
+                            <img src="img/HTML_icon.png" alt="HTML_icon">
+                        </li>
+                        <li>
+                            <img src="img/CSS_icon.png" alt="CSS_icon">
+                        </li>
+                        <li>
+                            <img src="img/jQuery_icon.png" alt="jQuery_icon">
+                        </li>
+                        <li>
+                            <img src="img/JavaScript_icon.png" alt="JavaScript_icon">
+                        </li>
+                    </ul> <!-- work__skill -->
+
+                    <div class="link link-ver-04">
+                        <a href="http://nawon-pofol.netlify.app" class="btn__view" target="_blank" title="새창으로 사이트 보기">VIEW SITE</a>
+                    </div> <!-- link -->
+
+                    <div class="work__explain">
+                        <p>OVERVIEW</p>
+                        <p>
+                        낙원: LAST PARADISE의 게임 홈페이지를 참고하여 디자인과 기능을 구현하고, 반응형 웹을 적용하였습니다.
+                        </p>
+                    </div> <!-- work__explain -->
+
+                </article> <!-- work_info -->
+
+                <figure class="work__image work__image-ver-04">
+                    <img src="img/낙원 LAST PARADISE ver1.png" alt="낙원 LAST PARADISE 목업사진">
+                </figure> <!-- work__image -->
+            </section> <!-- main__work -->
+
+            <section class="main__work main__page" id="uiux">
+                <h2>작업물</h2>
+                <article class="work__info work__info-ver-05">
+                    <div class="work__header work__header-ver-05">
+                        <span>UI / UX</span>
+                        <p>UI / UX DESIGN</p>
+                        <p>개인 프로젝트</p>
+                        <p>PROTOTYPE</p>
+                        <h3>M-Ocean</h3>
+                    </div> <!-- work__header -->
+                    <dl>
+                        <div class="work__details">
+                            <dt>작업기간</dt>
+                            <dd>5일</dd>
+                        </div>
+
+                        <div class="work__details">
+                            <dt>기여도</dt>
+                            <dd>100%</dd>
+                        </div>
+                    </dl>
+
+                    <ul class="work__skill">
+                        <li>
+                            <img src="img/Photoshop_icon.png" alt="Photoshop_icon">
+                        </li>
+                        <li>
+                            <img src="img/Illustrator_icon.png" alt="Illustrator_icon">
+                        </li>
+                        <li>
+                            <img src="img/Figma_icon.png" alt="Figma_icon">
+                        </li>
+                    </ul> <!-- work__skill -->
+
+                    <div class="link link-ver-05">
+                        <a href="uiuxdesign.html" class="btn__view" target="_blank" title="새창으로 사이트 보기">자세히 보기</a>
+                    </div> <!-- link -->
+
+                    <div class="work__explain">
+                        <p>OVERVIEW</p>
+                        <p>
+                        M-Ocean은 음악을 감상하고 탐색하는 데 최적화된 노래 앱으로
+                        세련된 디자인과 사용자 친화적인 인터페이스를 통해 음악 검색과 재생을 간편하게 합니다.
+                        </p>
+                    </div> <!-- work__explain -->
+
+                </article> <!-- work_info -->
+
+                <figure class="work__image work__image-ver-05">
+                    <img src="img/M-Ocean Mockup.png" alt="M-Ocean 목업사진">
+                </figure> <!-- work__image -->
+            </section> <!-- main__work -->
+
+            <section class="main__work main__page" id="redesign">
+                <h2>작업물</h2>
+                <article class="work__info work__info-ver-06">
+                    <div class="work__header work__header-ver-06">
+                        <span>REDESIGN</span>
+                        <p>HWATU REDESIGN</p>
+                        <p>팀 프로젝트</p>
+                        <p>화투 REDESIGN</p>
+                        <h3>화투 7月, 8月, 9月</h3>
+                    </div> <!-- work__header -->
+                    <dl>
+                        <div class="work__details">
+                            <dt>작업기간</dt>
+                            <dd>5일</dd>
+                        </div>
+
+                        <div class="work__details">
+                            <dt>기여도</dt>
+                            <dd>30%</dd>
+                        </div>
+                    </dl>
+
+                    <ul class="work__skill">
+                        <li>
+                            <img src="img/Photoshop_icon.png" alt="Photoshop_icon">
+                        </li>
+                        <li>
+                            <img src="img/Illustrator_icon.png" alt="Illustrator_icon">
+                        </li>
+                    </ul> <!-- work__skill -->
+
+                    <div class="link link-ver-06">
+                        <a href="hwatu redesign.html" class="btn__view" target="_blank" title="새창으로 사이트 보기">자세히 보기</a>
+                    </div> <!-- link -->
+
+                    <div class="work__explain">
+                        <p>OVERVIEW</p>
+                        <p>
+                        "별의 커비 화투"는 사랑스러운 커비 세계관을 기반으로 하여 화투 카드의 전통적인 요소와 현대적인 그래픽 스타일을 결합한 독창적인 디자인입니다.
+                        커비의 다양한 캐릭터를 생동감 있게 표현하였고 시각적으로도 즐거운 경험을 제공하기위해 노력했습니다.
+                        </p>
+                    </div> <!-- work__explain -->
+
+                </article> <!-- work_info -->
+
+                <figure class="work__image work__image-ver-06">
+                    <img src="img/팀프로젝트 화투 목업.png" alt="팀프로젝트 화투 목업사진">
+                </figure> <!-- work__image -->
+            </section> <!-- main__work -->
+
+            <section class="main__work main__page" id="package">
+                <h2>작업물</h2>
+                <article class="work__info work__info-ver-07">
+                    <div class="work__header work__header-ver-07">
+                        <span>PACKAGE DESIGN</span>
+                        <p>SNACK PACKAGE DESIGN</p>
+                        <p>개인 프로젝트</p>
+                        <p>과자 패키지 디자인</p>
+                        <h3>롯데 빼빼로</h3>
+                    </div> <!-- work__header -->
+                    <dl>
+                        <div class="work__details">
+                            <dt>작업기간</dt>
+                            <dd>3일</dd>
+                        </div>
+
+                        <div class="work__details">
+                            <dt>기여도</dt>
+                            <dd>100%</dd>
+                        </div>
+                    </dl>
+
+                    <ul class="work__skill">
+                        <li>
+                            <img src="img/Photoshop_icon.png" alt="Photoshop_icon">
+                        </li>
+                    </ul> <!-- work__skill -->
+
+                    <div class="link link-ver-07">
+                        <a href="snack package design.html" class="btn__view" target="_blank" title="새창으로 사이트 보기">자세히 보기</a>
+                    </div> <!-- link -->
+
+                    <div class="work__explain">
+                        <p>OVERVIEW</p>
+                        <p>
+                        "짱구 빼빼로" 패키지는 사랑스럽고 유머러스한 짱구 캐릭터의 매력을 강조하여, 소비자들에게 친근함과 즐거움을 느낄 수 있게 디자인하였고, 
+                        짱구의 장난기 가득한 모습과 함께 빼빼로의 달콤한 매력을 조화롭게 표현했습니다.
+                        </p>
+                    </div> <!-- work__explain -->
+
+                </article> <!-- work_info -->
+
+                <figure class="work__image work__image-ver-07">
+                    <img src="img/짱구 빼빼로 목업.png" alt="짱구 빼빼로 목업사진">
+                </figure> <!-- work__image -->
+            </section> <!-- main__work -->
+
+        </main> <!-- main -->
+
+
+    </div> <!-- wrap -->
+</body>
+</html>

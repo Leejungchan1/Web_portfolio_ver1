@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+*{margin: 0; padding: 0; box-sizing: border-box;}
+a{text-decoration: none; color: inherit;}
+ul, li{list-style: none;}
+html, body{
+    font-size: 14px;
+    color: #444;
+}
+img{vertical-align: middle;}
+table{border-collapse: collapse;}
